@@ -1,0 +1,17 @@
+name = input("What is your name?")
+role = input("What is your role? ")
+experience = int(input("How many years of experience do you have? "))
+goal = input("What is your goal? ")
+favorite_cloud_provider = input("What is your favorite cloud provider? ")
+favorite_programming_language = input("What is your favorite programming language? ")
+
+
+print()
+print("====== AI Platform Engineering Bootcamp ====")
+print(f"Hello, {name}!")
+print(f"Current Role : {role}")
+print(f"Target Role : {goal}")
+print(f"Years of Experience : {experience}")
+print(f"Favorite Cloud Provider : {favorite_cloud_provider}")
+print(f"Favorite Programming Language : {favorite_programming_language}")
+print("welcome to your AI Engineering Journey!")
